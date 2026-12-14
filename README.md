@@ -64,6 +64,7 @@ python -m pip install numpy==2.4.6 PyYAML==6.0.3
 export SKILL_DIR="$PWD/skills/analogflow-standard5-tabpfn"
 python "$SKILL_DIR/scripts/standard5.py" verify --assets-only
 python -m unittest discover -s "$SKILL_DIR/tests" -v
+python -m unittest discover -s tools/tests -v
 python "$SKILL_DIR/scripts/standard5.py" replay-scores
 ```
 
@@ -91,14 +92,34 @@ python "$SKILL_DIR/scripts/standard5.py" verify
 公开下载的模型依其原始非商业许可分发；已有独立授权者按自己的适用协议使用。
 本项目不向其他用户转授仓库所有者的个人授权。
 
-下载以下文件到同一目录：
+权重压缩包约 778 MiB，以五个分片发布，便于并行传输。下载到同一目录：
 
-- [固定权重压缩包](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz)
-- [权重包 SHA256](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.sha256)
+- [part001](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part001)、[part002](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part002)、[part003](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part003)、[part004](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part004)、[part005](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part005)
+- [分片清单 MODEL_PARTS.json](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/MODEL_PARTS.json)
+- [完整权重包 SHA256](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.sha256)
 
-解压并校验：
+先将实际下载目录记为 `MODEL_DIR`；通过网页下载的使用者也需要设置：
 
 ```bash
+export MODEL_DIR='/absolute/path/to/weights-download'
+```
+
+已安装并登录 GitHub CLI 的使用者，也可在仓库根目录一次下载全部分片：
+
+```bash
+gh release download v1.0.0-standard5 --repo qlf2228622081-cmyk/qlf-RCpredict \
+  --pattern 'tabpfn-v3.5-20260909-local-weights.tar.gz.part*' \
+  --pattern 'MODEL_PARTS.json' \
+  --pattern 'tabpfn-v3.5-20260909-local-weights.tar.gz.sha256' \
+  --dir "$MODEL_DIR"
+```
+
+在仓库根目录运行合并工具；它逐片和整体校验，任何缺失或损坏都会报错，并保留已有的不同内容文件。
+合并成功后再解压：
+
+```bash
+python tools/assemble_weights.py --parts-dir "$MODEL_DIR"
+cd "$MODEL_DIR"
 sha256sum -c tabpfn-v3.5-20260909-local-weights.tar.gz.sha256
 tar -xzf tabpfn-v3.5-20260909-local-weights.tar.gz
 cd tabpfn-v3.5-20260909
@@ -216,4 +237,5 @@ python "$SKILL_DIR/scripts/export_n1.py" \
 python3 tools/build_release.py --model-path /absolute/path/to/tabpfn-v3.5-20260909.safetensors
 ```
 
-脚本只接受已锁定的权重，执行本地打包，不上传、不下载、不升级模型。
+脚本只接受已锁定的权重，执行本地打包并生成五个传输分片及 `MODEL_PARTS.json`，
+不上传、不下载、不升级模型。`tools/assemble_weights.py` 用于逐片校验并重建原压缩包。

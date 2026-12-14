@@ -4,6 +4,7 @@ import argparse
 import gzip
 import hashlib
 import json
+import math
 import tarfile
 import tempfile
 from pathlib import Path
@@ -40,6 +41,30 @@ def archive(path,folder,entries):
     receipt=path.with_name(path.name+'.sha256')
     receipt.write_text(f'{digest}  {path.name}\n')
     return {'filename':path.name,'bytes':path.stat().st_size,'sha256':digest}
+
+
+def split_model_archive(path,count=5):
+    size=path.stat().st_size;part_size=math.ceil(size/count);parts=[]
+    with path.open('rb') as source:
+        for i in range(1,count+1):
+            target=path.with_name(path.name+f'.part{i:03d}');h=hashlib.sha256();remaining=part_size
+            existing=target.exists()
+            out=None if existing else target.open('wb')
+            try:
+                while remaining:
+                    block=source.read(min(2**20,remaining))
+                    if not block:break
+                    if out is not None:out.write(block)
+                    h.update(block);remaining-=len(block)
+            finally:
+                if out is not None:out.close()
+            if existing and (target.stat().st_size!=part_size-remaining or sha(target)!=h.hexdigest()):
+                raise FileExistsError(f'existing transfer part differs: {target}')
+            parts.append({'filename':target.name,'bytes':target.stat().st_size,'sha256':h.hexdigest()})
+    manifest={'archive_filename':path.name,'archive_bytes':size,'archive_sha256':sha(path),'parts':parts}
+    record=path.parent/'MODEL_PARTS.json';content=json.dumps(manifest,indent=2)+'\n'
+    if not record.exists() or record.read_text()!=content:record.write_text(content)
+    return manifest
 
 
 def main():
@@ -90,8 +115,9 @@ def main():
         entries += [(metadata/'SHA256SUMS','SHA256SUMS'),(model,expected['filename'])]
         result.append(archive(out/'tabpfn-v3.5-20260909-local-weights.tar.gz',
             'tabpfn-v3.5-20260909',entries))
+    transfer=split_model_archive(out/'tabpfn-v3.5-20260909-local-weights.tar.gz')
     write(out/'BUILD_REPORT.json',{'tag':'v1.0.0-standard5','artifacts':result,
-        'checkpoint_sha256':expected['sha256'],'checkpoint_bytes':model.stat().st_size})
+        'weight_transfer':transfer,'checkpoint_sha256':expected['sha256'],'checkpoint_bytes':model.stat().st_size})
     print(json.dumps(result,indent=2))
 
 
