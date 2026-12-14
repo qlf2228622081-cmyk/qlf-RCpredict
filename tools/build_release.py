@@ -43,8 +43,10 @@ def archive(path,folder,entries):
     return {'filename':path.name,'bytes':path.stat().st_size,'sha256':digest}
 
 
-def split_model_archive(path,count=5):
-    size=path.stat().st_size;part_size=math.ceil(size/count);parts=[]
+def split_model_archive(path,count=None):
+    size=path.stat().st_size
+    part_size=32*1024*1024 if count is None else math.ceil(size/count)
+    count=math.ceil(size/part_size);parts=[]
     with path.open('rb') as source:
         for i in range(1,count+1):
             target=path.with_name(path.name+f'.part{i:03d}');h=hashlib.sha256();remaining=part_size

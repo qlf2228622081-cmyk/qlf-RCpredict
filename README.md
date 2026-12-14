@@ -92,9 +92,10 @@ python "$SKILL_DIR/scripts/standard5.py" verify
 公开下载的模型依其原始非商业许可分发；已有独立授权者按自己的适用协议使用。
 本项目不向其他用户转授仓库所有者的个人授权。
 
-权重压缩包约 778 MiB，以五个分片发布，便于并行传输。下载到同一目录：
+权重压缩包约 778 MiB，以不超过 32 MiB 的小分片发布，便于在连接时限内完成传输。
+下载所有分片及清单到同一目录；合并程序自动读取清单中的片数：
 
-- [part001](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part001)、[part002](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part002)、[part003](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part003)、[part004](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part004)、[part005](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.part005)
+- [Release 中的全部 `.partNNN` 分片](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/tag/v1.0.0-standard5)
 - [分片清单 MODEL_PARTS.json](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/MODEL_PARTS.json)
 - [完整权重包 SHA256](https://github.com/qlf2228622081-cmyk/qlf-RCpredict/releases/download/v1.0.0-standard5/tabpfn-v3.5-20260909-local-weights.tar.gz.sha256)
 
@@ -237,5 +238,5 @@ python "$SKILL_DIR/scripts/export_n1.py" \
 python3 tools/build_release.py --model-path /absolute/path/to/tabpfn-v3.5-20260909.safetensors
 ```
 
-脚本只接受已锁定的权重，执行本地打包并生成五个传输分片及 `MODEL_PARTS.json`，
+脚本只接受已锁定的权重，执行本地打包并生成小分片及 `MODEL_PARTS.json`，
 不上传、不下载、不升级模型。`tools/assemble_weights.py` 用于逐片校验并重建原压缩包。
