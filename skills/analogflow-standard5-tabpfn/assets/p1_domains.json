@@ -1,0 +1,2356 @@
+{
+  "schema": "p1_legal_domain.v1",
+  "circuits": {
+    "NMCNR": {
+      "schema": "p1_legal_domain.circuit.v1",
+      "alias": "NMCNR",
+      "devices": [
+        {
+          "instance": "xm11",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*10",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm7",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net049",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm10",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net043",
+            "G": "net050",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M10*1",
+          "width_variable": "W_M10",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M10",
+          "length_expression": "L_M10",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm6",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net050",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm5",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm9",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vinp",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm8",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vinn",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm4",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net31",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "4*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm3",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm2",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "dm_1",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm1",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm0",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "Ib",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm23",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "net049",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M23*1",
+          "width_variable": "W_M23",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M23",
+          "length_expression": "L_M23",
+          "separate_ds": true,
+          "kelvin": true,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm22",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net049",
+            "G": "net043",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M21*1",
+          "width_variable": "W_M21",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M21",
+          "length_expression": "L_M21",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm21",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net043",
+            "G": "net043",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M21*1",
+          "width_variable": "W_M21",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M21",
+          "length_expression": "L_M21",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm19",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm15",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "vb3",
+            "S": "dm_2",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm20",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm16",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net050",
+            "G": "vb3",
+            "S": "net063",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm17",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net54",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm14",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "vb3",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm12",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "vb3",
+            "S": "net54",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm18",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net56",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm13",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "dm_1",
+            "G": "vb3",
+            "S": "net56",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        }
+      ],
+      "variables": {
+        "W_M0": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm11",
+            "xm7",
+            "xm6",
+            "xm5",
+            "xm4",
+            "xm3",
+            "xm2",
+            "xm1",
+            "xm0"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M10": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm10"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M8": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm9",
+            "xm8"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M23": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm23"
+          ],
+          "minimum_grid_value": 1.0
+        },
+        "W_M21": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm22",
+            "xm21"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M17": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm19",
+            "xm15",
+            "xm20",
+            "xm16",
+            "xm17",
+            "xm14",
+            "xm12",
+            "xm18",
+            "xm13"
+          ],
+          "minimum_grid_value": 1.0
+        }
+      },
+      "kelvin_src": [
+        "xm23"
+      ],
+      "recipe_p1_spec": {
+        "mos_max_cell_w": 60.0,
+        "rail_w": 0.6,
+        "rail_contact_pitch": 2.0,
+        "mim_mode": "parallel",
+        "mim_unit_um": 13.0,
+        "mim_blocks": {
+          "xc0": 1,
+          "xc1": 1
+        },
+        "mim_aspect": {
+          "xc0": 1.0,
+          "xc1": 1.0
+        },
+        "mim_bottom": {
+          "xc0": "net050",
+          "xc1": "net049"
+        },
+        "mos_split": {},
+        "mos_height": {
+          "xm10": 3.2,
+          "xm21": 11.38,
+          "xm22": 11.38
+        },
+        "r0_form": "source",
+        "mim_units": {},
+        "kelvin_src": [
+          "xm23"
+        ],
+        "mos_dummies": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          16
+        ],
+        "r0_dummies": 2,
+        "mos_pad_dummies": true,
+        "r0_max_seg_um": 60.0,
+        "r0_segments": 0,
+        "mim_array": {
+          "name": "xcomp",
+          "unit_div": 2,
+          "s": 1.6,
+          "map": [
+            "DR111000D",
+            "DR110000D",
+            "DR110000D",
+            "DD100000D",
+            "DDD00DDDD",
+            "DDDDDDDDD"
+          ],
+          "col_w": {
+            "0": 3.0,
+            "8": 3.0
+          },
+          "row_h": {
+            "5": 3.0
+          }
+        }
+      },
+      "config_source": "/home/qlf/AnalogGym-Opt/circuit_configs/amp_nmcnr.yaml",
+      "netlist_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/AnalogGym-Opt/simulation_files/amp_nmcnr/AMP_NMCNR_Pin_3_HSPICE_130.txt",
+      "netlist_sha256": "ecad361d17c475534fdcf90d150c80c32f8902d0524a8897417bab94cb88c221",
+      "p1_spec_sha256": "4711629ff9893cf08f856c5679bc857efee0d675919463d704fae99a844055b8"
+    },
+    "SMCNR": {
+      "schema": "p1_legal_domain.circuit.v1",
+      "alias": "SMCNR",
+      "devices": [
+        {
+          "instance": "xm0",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "Ib",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm1",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net53",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M1*1",
+          "width_variable": "W_M1",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M1",
+          "length_expression": "L_M1",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm2",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M2*1",
+          "width_variable": "W_M2",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M2",
+          "length_expression": "L_M2",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm3",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "outp",
+            "G": "vinn",
+            "S": "net53",
+            "B": "vdda"
+          },
+          "width_expression": "W_M3*1",
+          "width_variable": "W_M3",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M3",
+          "length_expression": "L_M3",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm4",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "outn",
+            "G": "vinp",
+            "S": "net53",
+            "B": "vdda"
+          },
+          "width_expression": "W_M3*1",
+          "width_variable": "W_M3",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M3",
+          "length_expression": "L_M3",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm5",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "outp",
+            "G": "outp",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M5*1",
+          "width_variable": "W_M5",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M5",
+          "length_expression": "L_M5",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm6",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "outn",
+            "G": "outp",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M5*1",
+          "width_variable": "W_M5",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M5",
+          "length_expression": "L_M5",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm7",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "outn",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M7*1",
+          "width_variable": "W_M7",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M7",
+          "length_expression": "L_M7",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        }
+      ],
+      "variables": {
+        "W_M0": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm0"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M1": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm1"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M2": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm2"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M3": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm3",
+            "xm4"
+          ],
+          "minimum_grid_value": 1.0
+        },
+        "W_M5": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm5",
+            "xm6"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M7": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm7"
+          ],
+          "minimum_grid_value": 0.5
+        }
+      },
+      "kelvin_src": [],
+      "recipe_p1_spec": {
+        "mos_max_cell_w": 20.0,
+        "rail_w": 0.6,
+        "rail_contact_pitch": 2.0,
+        "mim_mode": "m3_1",
+        "mim_unit_um": 15.0,
+        "mim_blocks": {
+          "xc0": 1
+        },
+        "mim_aspect": {
+          "xc0": 2.0
+        },
+        "mim_bottom": {
+          "xc0": "net027"
+        },
+        "mos_split": {},
+        "mos_height": {},
+        "r0_form": "series",
+        "mim_units": {},
+        "kelvin_src": [],
+        "mos_dummies": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          16
+        ],
+        "r0_dummies": 0,
+        "mos_pad_dummies": true,
+        "r0_max_seg_um": 60.0,
+        "r0_segments": 0,
+        "mim_array": {}
+      },
+      "config_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/s4_de_paired_smcnr_revised_20261204_01/circuit_configs/amp_smcnr.yaml",
+      "netlist_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/AnalogGym-Opt/simulation_files/amp_smcnr/AMP_SMCNR_Pin_2_HSPICE_130.txt",
+      "netlist_sha256": "e2ea2c5d291e9f8d982bf9dbd3bb3d91d3f16d04bf621c7436729e43abb01c21",
+      "p1_spec_sha256": "48835233dc18cb97df0cf9461ac3bfcad2112ab9c63fa0023f4250810d49598b"
+    },
+    "Cascode": {
+      "schema": "p1_legal_domain.circuit.v1",
+      "alias": "Cascode",
+      "devices": [
+        {
+          "instance": "xm0",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "Ib",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm1",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm2",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "dm_1",
+            "G": "dm_1",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm3",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm4",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net31",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "2*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm11",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "4*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm5",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M5*1",
+          "width_variable": "W_M5",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M5",
+          "length_expression": "L_M5",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm6",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net050",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M5*1",
+          "width_variable": "W_M5",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M5",
+          "length_expression": "L_M5",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm8",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vinn",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm9",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vinp",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm14",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "vb3",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm12",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "vb3",
+            "S": "net54",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm17",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net54",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm13",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "dm_1",
+            "G": "vb3",
+            "S": "net56",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm18",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net56",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm15",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "vb3",
+            "S": "dm_2",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm16",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net050",
+            "G": "vb3",
+            "S": "net063",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm19",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*12",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm20",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*12",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm68",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "net050",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M68*1",
+          "width_variable": "W_M68",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M68",
+          "length_expression": "L_M68",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        }
+      ],
+      "variables": {
+        "W_M0": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm0",
+            "xm1",
+            "xm2",
+            "xm3",
+            "xm4",
+            "xm11"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M5": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm5",
+            "xm6"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M8": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm8",
+            "xm9"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M17": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm14",
+            "xm12",
+            "xm17",
+            "xm13",
+            "xm18",
+            "xm15",
+            "xm16",
+            "xm19",
+            "xm20"
+          ],
+          "minimum_grid_value": 1.0
+        },
+        "W_M68": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm68"
+          ],
+          "minimum_grid_value": 0.5
+        }
+      },
+      "kelvin_src": [],
+      "recipe_p1_spec": {
+        "mos_max_cell_w": 18.0,
+        "rail_w": 0.6,
+        "rail_contact_pitch": 2.0,
+        "mim_mode": "m3_1",
+        "mim_unit_um": 15.0,
+        "mim_blocks": {
+          "xc0": 1
+        },
+        "mim_aspect": {
+          "xc0": 1.0
+        },
+        "mim_bottom": {
+          "xc0": "vout"
+        },
+        "mos_split": {
+          "xm8": 2,
+          "xm9": 2,
+          "xm19": 2,
+          "xm20": 2,
+          "xm15": 2,
+          "xm16": 2,
+          "xm5": 2,
+          "xm6": 2
+        },
+        "mos_height": {},
+        "r0_form": "native",
+        "mim_units": {},
+        "kelvin_src": [],
+        "mos_dummies": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "r0_dummies": 0,
+        "mos_pad_dummies": true,
+        "r0_max_seg_um": 60.0,
+        "r0_segments": 0,
+        "mim_array": {
+          "name": "xc0arr",
+          "map": [
+            "D00D",
+            "D00D",
+            "DDDD"
+          ],
+          "unit_div": 4,
+          "s": 2.2,
+          "stack": 1,
+          "inner_pin": true,
+          "tie_sides": [
+            "bottom"
+          ],
+          "col_w": {
+            "0": 3.0,
+            "3": 3.0
+          },
+          "row_h": {
+            "2": 3.0
+          }
+        }
+      },
+      "config_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/s4_de_paired_revised_20261204_01/circuit_configs/amp_cascode_miller.yaml",
+      "netlist_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/AnalogGym-Opt/simulation_files/amp_cascode_miller/AMP_CASCODE_MILLER_Pin_2_HSPICE_130.txt",
+      "netlist_sha256": "e533e0bee3284d383096801044906bf4a2c1c544a9edd33a5a51a01d76f01b74",
+      "p1_spec_sha256": "2ab13a4c45cdb6629670809e02e41284cc285efb6471c4e799bcd03ec8a54342"
+    },
+    "TCFC": {
+      "schema": "p1_legal_domain.circuit.v1",
+      "alias": "TCFC",
+      "validation_status": "SOURCE_DERIVED_NOT_DEVGEN_VALIDATED",
+      "devices": [
+        {
+          "instance": "xm66",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net10",
+            "G": "vb2",
+            "S": "net049",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*48",
+          "length_expression": "L_M0",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm11",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "voutp",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M11*1",
+          "width_variable": "W_M11",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M11",
+          "length_expression": "L_M11",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm7",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net049",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*48",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm10",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net043",
+            "G": "voutp",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M10*1",
+          "width_variable": "W_M10",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M10",
+          "length_expression": "L_M10",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm57",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "Ib",
+            "G": "vb2",
+            "S": "net2",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm65",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb2",
+            "G": "vb2",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm6",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "voutp",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "4*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm5",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "voutn",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "4*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm9",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vinp",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm8",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vinn",
+            "S": "net31",
+            "B": "net31"
+          },
+          "width_expression": "W_M8*1",
+          "width_variable": "W_M8",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M8",
+          "length_expression": "L_M8",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm4",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net31",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "8*M_M0",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm62",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "vb2",
+            "S": "net8",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm3",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net8",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm61",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net7",
+            "G": "vb2",
+            "S": "net6",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm2",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net6",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm58",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "vb2",
+            "S": "net3",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm1",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net3",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm0",
+          "model": "sky130_fd_pr__pfet_01v8",
+          "nets": {
+            "D": "net2",
+            "G": "Ib",
+            "S": "vdda",
+            "B": "vdda"
+          },
+          "width_expression": "W_M0*1",
+          "width_variable": "W_M0",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M0*4",
+          "length_expression": "L_M0",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm23",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vout",
+            "G": "net10",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M23*1",
+          "width_variable": "W_M23",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M23",
+          "length_expression": "L_M23",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm70",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net043",
+            "G": "net043",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M70*1",
+          "width_variable": "W_M70",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M70",
+          "length_expression": "L_M70",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm69",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net10",
+            "G": "net043",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M70*1",
+          "width_variable": "W_M70",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M70",
+          "length_expression": "L_M70",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm19",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "dm_2",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm15",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "voutn",
+            "G": "vb3",
+            "S": "dm_2",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm20",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net063",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm16",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "voutp",
+            "G": "vb3",
+            "S": "net063",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*8",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm17",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net54",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm14",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb3",
+            "G": "vb3",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm12",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb4",
+            "G": "vb3",
+            "S": "net54",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm18",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net56",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm13",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net7",
+            "G": "vb3",
+            "S": "net56",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm64",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "net9",
+            "G": "vb4",
+            "S": "gnda",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": false,
+          "kelvin": false,
+          "finger_min_um": null,
+          "width_variable_minimum": 0.5,
+          "width_variable_grid_minimum": 0.5,
+          "mos_height_padding_changes_diffusion_span": false
+        },
+        {
+          "instance": "xm63",
+          "model": "sky130_fd_pr__nfet_01v8",
+          "nets": {
+            "D": "vb2",
+            "G": "vb3",
+            "S": "net9",
+            "B": "gnda"
+          },
+          "width_expression": "W_M17*1",
+          "width_variable": "W_M17",
+          "width_scale": 1.0,
+          "multiplicity_expression": "M_M17*4",
+          "length_expression": "L_M17",
+          "separate_ds": true,
+          "kelvin": false,
+          "finger_min_um": 0.98,
+          "width_variable_minimum": 0.98,
+          "width_variable_grid_minimum": 1.0,
+          "mos_height_padding_changes_diffusion_span": false
+        }
+      ],
+      "variables": {
+        "W_M0": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm66",
+            "xm7",
+            "xm57",
+            "xm65",
+            "xm6",
+            "xm5",
+            "xm4",
+            "xm62",
+            "xm3",
+            "xm61",
+            "xm2",
+            "xm58",
+            "xm1",
+            "xm0"
+          ],
+          "minimum_grid_value": 1.0
+        },
+        "W_M11": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm11"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M10": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm10"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M8": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm9",
+            "xm8"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M23": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm23"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M70": {
+          "minimum": 0.5,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm70",
+            "xm69"
+          ],
+          "minimum_grid_value": 0.5
+        },
+        "W_M17": {
+          "minimum": 0.98,
+          "step": 0.1,
+          "original_global_bounds": [
+            0.5,
+            10
+          ],
+          "instances": [
+            "xm19",
+            "xm15",
+            "xm20",
+            "xm16",
+            "xm17",
+            "xm14",
+            "xm12",
+            "xm18",
+            "xm13",
+            "xm64",
+            "xm63"
+          ],
+          "minimum_grid_value": 1.0
+        }
+      },
+      "kelvin_src": [],
+      "conditional_kelvin": {
+        "instances": [
+          "xm23"
+        ],
+        "rule": "If xm23 is enabled as Kelvin, W_M23 >= 1.0 um on the 0.1-um grid; inactive in the frozen matched_frame2_v1 recipe"
+      },
+      "recipe_p1_spec": {
+        "recipe_id": "matched_frame2_v1",
+        "kelvin_src": [],
+        "mos_dummies": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/AnalogGym-Opt/circuit_configs/amp_tcfc.yaml",
+      "netlist_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/AnalogGym-Opt/simulation_files/amp_tcfc/AMP_TCFC_Pin_3_HSPICE_130.txt",
+      "netlist_sha256": "0f43fc799a060cecd65e8d444c351ec170eb8e3f30aa5d5f480eb07a2ff5dc87",
+      "config_sha256": "b6fbd62adbd43107711978a739da1ab3859e358ce60b7172af49be68768804d4",
+      "constraints_source": "/home/qlf/AnalogFlow-AgenticRL-main/Dataset/experiments/upstream_delivery_v2_import_20261125_01/payload/upstream_repository/delivery/analogflow_agenticrl_materials_20261125_v2/AnalogGym-Opt/layout/constraints/amp_tcfc_v1.json",
+      "constraints_sha256": "e5736ad69e0d1e15ade84a4d23e8844b4383b434878505604a5c9b4d0effe718",
+      "recipe_source": "/home/qlf/AnalogFlow-AgenticRL-main/analog-harness/state/tables/T10_recipes.json",
+      "recipe_source_sha256": "6c14205233679af79ee7883f1f98a1c9c5749218b25c66da94c8a172461ee698",
+      "mos_cell_sha256": "70ed5fdbeda6c71f9b3981665fbb2f8a2b37e153623c810c4050e9067df61261",
+      "p1_spec_sha256": "5b351e7bd6d84456bd808ff8bc9b5f15091e37b10b4b07211ed020d59900cc43"
+    }
+  }
+}

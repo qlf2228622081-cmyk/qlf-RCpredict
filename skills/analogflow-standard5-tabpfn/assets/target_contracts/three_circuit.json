@@ -1,0 +1,47 @@
+{
+  "version": "tt8_stab4_20261209_02",
+  "status": "user_confirmed_task_specific_contract",
+  "scope": "tabpfn_n2e_role_three_arm_20261209_01",
+  "parent_contract_version": "20261124_02",
+  "input_contract_path": "Dataset/configs/rc_pvt_target_contract_20261124_02.json",
+  "input_contract_sha256": "59b5b7a9883179e9bdb9327e3eae36585aa49a6802704883442929b8ddadf981",
+  "TT_input_metrics_ordered": [
+    "gain_db",
+    "gbw_hz",
+    "pm_min_deg",
+    "gm_db",
+    "power_mw",
+    "psrn_db",
+    "sr_v_per_us",
+    "settling_s"
+  ],
+  "TT_input_units_ordered": ["dB", "Hz", "deg", "dB", "mW", "dB", "V/us", "s"],
+  "TT_input_transform_ordered": ["identity", "log10", "identity", "identity", "log10", "identity", "log10", "log10"],
+  "output_metrics_ordered": ["pm_min_deg", "gm_db", "s_m", "m_t"],
+  "output_units_ordered": ["deg", "dB", "1", "1"],
+  "output_transform_ordered": ["identity", "identity", "identity", "identity"],
+  "output_semantics": "same-sizing post-layout loop-stability targets occupying the four-item N2E stability-evaluation position",
+  "condition_scope": "standard_RC_x_five_PVT_only",
+  "rc_ordered": ["standard"],
+  "pvt_ordered": [
+    "tt_1p80V_27C",
+    "fs_1p98V_125C",
+    "ss_1p62V_m25C",
+    "ff_1p98V_m25C",
+    "sf_1p62V_125C"
+  ],
+  "target_source": "NMCNR, SMCNR, and Cascode accepted full-200 archives; only standard-RC rows are projected",
+  "calibration_rule": {
+    "type": "directional_false_safe_quantile",
+    "alpha": 0.25,
+    "residual": "actual_minus_oof_prediction",
+    "bias": "mean(residual)",
+    "finite_sample_rank_one_based": "min(n,ceil((n+1)*(1-alpha)))",
+    "g_low": "q_k(max(0,prediction-actual))",
+    "g_high": "q_k(max(0,actual-prediction))",
+    "guard_order": "[g_low,g_high]",
+    "zero_guard_default": false
+  },
+  "predecessor_contract_sha256": "781c595c0addd96448c468856c28fc337dbeb13acb9eb6506233f0705ffc998f",
+  "historical_contracts_and_results": "unchanged; this file is an independent task contract"
+}

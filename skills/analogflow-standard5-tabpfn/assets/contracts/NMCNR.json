@@ -1,0 +1,172 @@
+{
+  "contract": "goodenough_v2",
+  "version": "goodenough_v2_20261012",
+  "circuit": "amp_nmcnr",
+  "exam_reference": "exam_v1_20261008",
+  "previous": "goodenough_v1_20261009",
+  "load_capacitance_pf": 100,
+  "performance": {
+    "gain_db": {
+      "min": 110.0,
+      "v1": ">= 110",
+      "exam": ">= 130",
+      "why": "unchanged"
+    },
+    "gbw_hz": {
+      "min": 1200000.0,
+      "v1": ">= 2.0e6",
+      "exam": ">= 2.5e6",
+      "why": "both c0 layouts give only 1.38-1.40 MHz at the hot slow RC corner (fs 1.98 V 125 C, R0 low + C high); keeping PM costs a little more bandwidth"
+    },
+    "vos_sys_v": {
+      "max": 0.0006,
+      "v1": "<= 500e-6",
+      "exam": "<= 60e-6",
+      "why": "about the random-offset sigma"
+    },
+    "cmrr_db": {
+      "max": -65.0,
+      "v1": "<= -70",
+      "exam": "<= -90",
+      "why": "passing is enough"
+    },
+    "psrp_db": {
+      "max": -65.0,
+      "v1": "<= -70",
+      "exam": "<= -90",
+      "why": "passing is enough"
+    },
+    "psrn_db": {
+      "max": -65.0,
+      "v1": "<= -70",
+      "exam": "<= -90",
+      "why": "passing is enough"
+    },
+    "psrr_db": {
+      "max": -65.0,
+      "v1": "<= -70",
+      "exam": "<= -90",
+      "why": "passing is enough"
+    },
+    "power_mw": {
+      "max": 0.4,
+      "v1": "<= 0.4",
+      "exam": "<= 0.3",
+      "why": "NOT relaxed (a front blocked by power: ask the user first)"
+    },
+    "sr_v_per_us": {
+      "min": 0.25,
+      "v1": ">= 0.30",
+      "exam": ">= 0.6",
+      "why": "passing is enough"
+    },
+    "settling_s": {
+      "max": 2.5e-06,
+      "v1": "<= 2.0e-6",
+      "exam": "<= 1e-6",
+      "why": "passing is enough"
+    },
+    "foml": {
+      "min": 60.0,
+      "v1": ">= 75",
+      "exam": ">= 300",
+      "why": "0.25 V/us x 100 pF / 0.4 mW"
+    },
+    "foms": {
+      "min": 300.0,
+      "v1": ">= 500",
+      "exam": ">= 1300",
+      "why": "1.2 MHz x 100 pF / 0.4 mW"
+    },
+    "tc_per_c": {
+      "max": 5e-05,
+      "v1": "<= 5e-5",
+      "exam": "<= 1e-5",
+      "why": "unchanged"
+    }
+  },
+  "stability": {
+    "n_gain_crossings": {
+      "eq": 1
+    },
+    "pm_min_deg": {
+      "min": 45.0,
+      "max": 90.0
+    },
+    "max_peak_above_fc_db": {
+      "max": -10.0
+    },
+    "gm_db": {
+      "min": 10.0
+    },
+    "conditional": {
+      "eq": false
+    },
+    "nyquist_closed_loop_rhp": {
+      "eq": 0
+    },
+    "s_m": {
+      "min": 0.5
+    },
+    "m_t": {
+      "max": 1.3
+    },
+    "small_overshoot_frac": {
+      "max": 0.25
+    },
+    "small_tail_within_band": {
+      "eq": true
+    },
+    "quiet_pre_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_post_kick_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_growing": {
+      "eq": false
+    }
+  },
+  "measurement": {
+    "start_phase_abs_deg": {
+      "max": 1.0
+    },
+    "max_phase_step_deg": {
+      "max": 90.0
+    },
+    "lc_vs_mb_ugf_rel": {
+      "max": 0.2
+    },
+    "lc_vs_mb_pm_abs_deg": {
+      "max": 5.0
+    },
+    "decks_ok": {
+      "eq": true
+    }
+  },
+  "ac_items": [
+    "gain_db",
+    "gbw_hz",
+    "cmrr_db",
+    "psrp_db",
+    "psrn_db",
+    "psrr_db",
+    "n_gain_crossings",
+    "pm_min_deg",
+    "max_peak_above_fc_db",
+    "gm_db",
+    "conditional",
+    "nyquist_closed_loop_rhp",
+    "s_m",
+    "m_t",
+    "foms"
+  ],
+  "area": {
+    "gds_bbox_um2": {
+      "max": 49354.3,
+      "exam": "<= 49354.3",
+      "why": "unchanged; smaller is better (back-end objective)"
+    }
+  },
+  "corners": "all corners present in the signoff report (21 PVT + RC corners at final verification; tt and binding corners while iterating)"
+}

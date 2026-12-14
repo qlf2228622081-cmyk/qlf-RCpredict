@@ -1,0 +1,120 @@
+{
+  "assets/contexts/Cascode.npz": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/contexts/Cascode_standard_rc_five.npz",
+    "source_sha256": "7c13f4ca1d66655bf9644cc21e00cf00e1edc400338f91120b45bb1b720ca7bb",
+    "delivered_sha256": "7c13f4ca1d66655bf9644cc21e00cf00e1edc400338f91120b45bb1b720ca7bb",
+    "changes": "none"
+  },
+  "assets/contexts/NMCNR.npz": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/contexts/NMCNR_standard_rc_five.npz",
+    "source_sha256": "36fa3ab2ae401518c9e41f1365ebaaf71bd2bef281e4641ac808c90e5953b813",
+    "delivered_sha256": "36fa3ab2ae401518c9e41f1365ebaaf71bd2bef281e4641ac808c90e5953b813",
+    "changes": "none"
+  },
+  "assets/contexts/SMCNR.npz": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/contexts/SMCNR_standard_rc_five.npz",
+    "source_sha256": "03f9be3d1157fa0656aed428c12d80519240834ee5f616962be967528e35b624",
+    "delivered_sha256": "03f9be3d1157fa0656aed428c12d80519240834ee5f616962be967528e35b624",
+    "changes": "none"
+  },
+  "assets/contexts/TCFC.npz": {
+    "source": "Dataset/experiments/tcfc_standard5_proxy_de_20261212_01/TCFC_STANDARD5_STAB4.npz",
+    "source_sha256": "ec7f2dfd138698c62ba90cdee8722a62360a7c31a899f32f84304255342e3e52",
+    "delivered_sha256": "ec7f2dfd138698c62ba90cdee8722a62360a7c31a899f32f84304255342e3e52",
+    "changes": "none"
+  },
+  "assets/target_contracts/three_circuit.json": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/target_contract_tt8_stab4_20261209_01.json",
+    "source_sha256": "5b6baa4e41cf66785d47d4e3fa236b9b86b877a5ae1370ea25a481e482325006",
+    "delivered_sha256": "5b6baa4e41cf66785d47d4e3fa236b9b86b877a5ae1370ea25a481e482325006",
+    "changes": "none"
+  },
+  "assets/target_contracts/TCFC.json": {
+    "source": "Dataset/experiments/tcfc_standard5_proxy_de_20261212_01/ONLINE_TARGET_CONTRACT.json",
+    "source_sha256": "89ed19ef058a1593ceeafaf02c3bc5ffc6e3209999aceed252c91eb9afcee0a2",
+    "delivered_sha256": "89ed19ef058a1593ceeafaf02c3bc5ffc6e3209999aceed252c91eb9afcee0a2",
+    "changes": "none"
+  },
+  "assets/calibration/three_circuit.json": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/oof/CALIBRATED_GUARDS.json",
+    "source_sha256": "02a24ef0e0092ba539a61f8e02327ed397db020fe18c319a6afe662893d46b87",
+    "delivered_sha256": "02a24ef0e0092ba539a61f8e02327ed397db020fe18c319a6afe662893d46b87",
+    "changes": "none"
+  },
+  "assets/calibration/TCFC.json": {
+    "source": "Dataset/experiments/tcfc_standard5_proxy_de_20261212_01/oof/CALIBRATED_GUARDS.json",
+    "source_sha256": "05309daf6bad8bf3a4a1853e6c57e066a4c98ae72585d271ee0cb40ae0c24bc3",
+    "delivered_sha256": "05309daf6bad8bf3a4a1853e6c57e066a4c98ae72585d271ee0cb40ae0c24bc3",
+    "changes": "none"
+  },
+  "assets/p1_domains.json": {
+    "source": "Dataset/experiments/p1_legal_domain_20261211_01/P1_LEGAL_DOMAIN.json",
+    "source_sha256": "230f8bc7d0e26711a5fd17c8304d04f2039073b73b4b0f8a43e986d98949a6fc",
+    "changes": "selected four circuits only",
+    "delivered_sha256": "092fbe4d38a788c9ea390373457db928bc01e2f2c9ff1367f7b0267e8453fdb6"
+  },
+  "assets/fixtures/Cascode.json": {
+    "source": "Dataset/experiments/tabpfn_strategy_b_online_20261211_01/episodes/tabpfn_n2e_three_arm_cascode_search_strategy_b_20261211_cascode/runs/R00020_S4-sizing_sizing_de_local",
+    "de_result_sha256": "3fd48ce4373d77e6725122ca7770342c0a7ffddcb98cb372cc4a54856228fb2c",
+    "request_sha256": "8b7e44a56a1bbc42c95c465e2b850ca84db763ca801fab16149b287616c0ef13",
+    "changes": "archived generation-zero sizing, N1 judge reports, prediction values and Strategy-B scores; no new inference",
+    "delivered_sha256": "41f6e52013ec165da8db7e191fbd777302540285606b67682fc5eb80eed19d1b"
+  },
+  "assets/fixtures/SMCNR.json": {
+    "source": "Dataset/experiments/tabpfn_strategy_b_online_20261211_01/episodes/tabpfn_n2e_three_arm_smcnr_search_strategy_b_20261211_smcnr/runs/R00020_S4-sizing_sizing_de_local",
+    "de_result_sha256": "bea94379f22755de6ef18521f8a8b08dc367748ad9f523a2b49d385e63057dc9",
+    "request_sha256": "6a467c65986d494ddff76991184300238796f5bc7525759e5013a488f46320f7",
+    "changes": "archived generation-zero sizing, N1 judge reports, prediction values and Strategy-B scores; no new inference",
+    "delivered_sha256": "de2f37e9ec305c2a2d4bcc3fc5500bec49e375e82c5cb6017203b384d4545296"
+  },
+  "assets/fixtures/NMCNR.json": {
+    "source": "Dataset/experiments/tabpfn_strategy_b_online_20261211_01/episodes/tabpfn_n2e_three_arm_nmcnr_search_strategy_b_20261211_nmcnr/runs/R00020_S4-sizing_sizing_de_local",
+    "de_result_sha256": "3f54d46317f759054eda906062ab1110140ef1202e19ddee6dbc08c992edb577",
+    "request_sha256": "03824b0bdccdaafdb6fae1477457724b190fb16b39e472d4aaa9b5f51b0fed92",
+    "changes": "archived generation-zero sizing, N1 judge reports, prediction values and Strategy-B scores; no new inference",
+    "delivered_sha256": "56b5976cd343577b58c805b6bb462bbaab1e51730c44ffefc9d6488c943efd6c"
+  },
+  "assets/fixtures/TCFC.json": {
+    "source": "Dataset/experiments/tcfc_standard5_proxy_de_20261212_01/online/strategy_b_c_r6/episodes/tabpfn_n2e_three_arm_tcfc_search_tcfc_strategy_b_c_r6_20261212/runs/R00008_S4-sizing_sizing_de_local",
+    "de_result_sha256": "8083e3766d10528b7533a2ada5bc6bcf8614cf6e95b0094161a8d5a1146d88ce",
+    "request_sha256": "5a43b7bc6f76280886a51ecafbea682ceec880c63eeb53cb070a74b274b69587",
+    "changes": "archived generation-zero sizing, N1 judge reports, prediction values and Strategy-B scores; no new inference",
+    "delivered_sha256": "6eb49e554d1577b440ddde8f1310bba5c3099526951937a28d1d3095dc8ad647"
+  },
+  "runtime/inference.py": {
+    "source": "analog-harness/plugins/sizing_de_local/tabpfn_feedback_runner.py",
+    "source_sha256": "1234ca5cae4ea7d1d128c7694fae7b5854019cdb18d209fb20e690511f822044",
+    "delivered_sha256": "d198c65619ac4b9a156cf2e10cfaa8dc4defeb95813794c3533049669de6c09a",
+    "changes": "package-relative root; remove unused full-25 projection function; derive standard row-count check from rows; add TCFC alias; prediction math unchanged; Revision 02: user-provided fixed local weight path/env; no checkpoint shipped; prediction arithmetic unchanged"
+  },
+  "runtime/scoring.py": {
+    "source": "analog-harness/plugins/sizing_de_local/de_driver.py",
+    "source_sha256": "acb63601f588a0136affc90d01582279996df8f0caa8e9aac88cb40ff8274f6d",
+    "delivered_sha256": "46131cd548103658e5225d4e4ced29a0d1548818c3f3b792ba19adfd45b33905",
+    "changes": "extract pure Strategy-B/validity functions; package-relative goodenough import; remove harness sys.path mutation; arithmetic unchanged"
+  },
+  "runtime/goodenough.py": {
+    "source": "analog-harness/analog_harness/goodenough.py",
+    "source_sha256": "1f9b80b08f8671b543de390b4fd34e33fe308dcfb57fe6af58e7b062933f2311",
+    "delivered_sha256": "9360d11939d0460b9afc06e924c8dd006c24a0fb55061ec047e0af6a11310981",
+    "changes": "package-relative root; public API always passes explicit contract"
+  },
+  "runtime/p1_filter.py": {
+    "source": "analog-harness/plugins/sizing_de_local/p1_filter.py",
+    "source_sha256": "f4c727fa3301fdaa4ce989c0835aaa2638f9a7d9497b9050a96d0835bcf9e660",
+    "delivered_sha256": "f4c727fa3301fdaa4ce989c0835aaa2638f9a7d9497b9050a96d0835bcf9e660",
+    "changes": "none"
+  },
+  "assets/runtime_profiles/three-circuit.json": {
+    "source": "Dataset/experiments/tabpfn_n2e_role_three_arm_20261209_01/oof/OOF_RUNTIME.json",
+    "source_sha256": "d8c6cb7abb4b34645410a0b3cd0047672ceafc54d10950945449610d4feca4a1",
+    "delivered_sha256": "d8c6cb7abb4b34645410a0b3cd0047672ceafc54d10950945449610d4feca4a1",
+    "changes": "none"
+  },
+  "assets/runtime_profiles/tcfc.json": {
+    "source": "Dataset/experiments/tcfc_standard5_proxy_de_20261212_01/oof/OOF_RUNTIME.json",
+    "source_sha256": "c4c073a120f4e06b9dcd0b37ae999c8bd684bd85e4a48576b590063803e81d98",
+    "delivered_sha256": "c4c073a120f4e06b9dcd0b37ae999c8bd684bd85e4a48576b590063803e81d98",
+    "changes": "none"
+  }
+}

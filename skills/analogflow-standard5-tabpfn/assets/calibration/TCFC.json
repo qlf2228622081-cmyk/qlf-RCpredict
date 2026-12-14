@@ -1,0 +1,70 @@
+{
+  "alpha": 0.25,
+  "circuit_guards": {
+    "TCFC": {
+      "gm_db": {
+        "alpha": 0.25,
+        "bias": -0.02391459928991358,
+        "formula": "g_low=q_k(max(0,prediction-actual)); g_high=q_k(max(0,actual-prediction)); k=min(n,ceil((n+1)*(1-alpha)))",
+        "g_high": 0.25841802978453465,
+        "g_low": 0.32054033193154297,
+        "guard": [
+          0.32054033193154297,
+          0.25841802978453465
+        ],
+        "n": 1000,
+        "rank_one_based": 751
+      },
+      "m_t": {
+        "alpha": 0.25,
+        "bias": -0.022665599783510394,
+        "formula": "g_low=q_k(max(0,prediction-actual)); g_high=q_k(max(0,actual-prediction)); k=min(n,ceil((n+1)*(1-alpha)))",
+        "g_high": 0.0,
+        "g_low": 0.05319369632523463,
+        "guard": [
+          0.05319369632523463,
+          0.0
+        ],
+        "n": 1000,
+        "rank_one_based": 751
+      },
+      "pm_min_deg": {
+        "alpha": 0.25,
+        "bias": -0.0874067232711975,
+        "formula": "g_low=q_k(max(0,prediction-actual)); g_high=q_k(max(0,actual-prediction)); k=min(n,ceil((n+1)*(1-alpha)))",
+        "g_high": 0.5108916101920187,
+        "g_low": 0.47169070583490225,
+        "guard": [
+          0.47169070583490225,
+          0.5108916101920187
+        ],
+        "n": 1000,
+        "rank_one_based": 751
+      },
+      "s_m": {
+        "alpha": 0.25,
+        "bias": -0.00025783647539815216,
+        "formula": "g_low=q_k(max(0,prediction-actual)); g_high=q_k(max(0,actual-prediction)); k=min(n,ceil((n+1)*(1-alpha)))",
+        "g_high": 0.013945618809765692,
+        "g_low": 0.012178148319028526,
+        "guard": [
+          0.012178148319028526,
+          0.013945618809765692
+        ],
+        "n": 1000,
+        "rank_one_based": 751
+      }
+    }
+  },
+  "rule": {
+    "alpha": 0.25,
+    "finite_sample_rank_one_based": "min(n,ceil((n+1)*(1-alpha)))",
+    "g_high": "q_k(max(0,actual-prediction))",
+    "g_low": "q_k(max(0,prediction-actual))",
+    "guard_order": "[g_low,g_high]",
+    "residual": "actual_minus_oof_prediction",
+    "type": "directional_false_safe_quantile",
+    "zero_guard_default": false
+  },
+  "source": "geometry-held-out OOF residuals"
+}

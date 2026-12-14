@@ -1,0 +1,176 @@
+{
+  "contract": "goodenough_tcfc_v3",
+  "version": "goodenough_tcfc_v3_20261021",
+  "circuit": "amp_tcfc",
+  "exam_reference": "exam_v1_20261020",
+  "previous": "goodenough_tcfc_v2_20261021",
+  "relaxed_by_user": "2026-10-20: gds_bbox_um2 7588.2 -> 14417.6, the exam line x the measured cost of the layout rules (x1.8679 -> 1.9).  No other item has ever moved.",
+  "load_capacitance_pf": 150,
+  "performance": {
+    "gain_db": {
+      "min": 100,
+      "v1": ">= 100",
+      "front": "115.806 @ ff_1p62V_125C / 110.582 @ sf_1p62V_125C / 114.794 @ ff_1p62V_125C",
+      "why": "NOT relaxed: the front already passes v1 (115.806 @ ff_1p62V_125C / 110.582 @ sf_1p62V_125C / 114.794 @ ff_1p62V_125C)"
+    },
+    "gbw_hz": {
+      "min": 1000000.0,
+      "v1": ">= 1e6",
+      "front": "2.56998e+06 @ fs_1p62V_125C / 1.49831e+06 @ fs_1p62V_125C / 2.37689e+06 @ fs_1p62V_125C",
+      "why": "NOT relaxed: the front already passes v1 (2.56998e+06 @ fs_1p62V_125C / 1.49831e+06 @ fs_1p62V_125C / 2.37689e+06 @ fs_1p62V_125C)"
+    },
+    "vos_sys_v": {
+      "max": 0.00041,
+      "v1": "<= 60e-6",
+      "front": "0.000261866 @ fs_1p62V_125C / 0.000164897 @ ss_1p62V_125C / 0.000372202 @ fs_1p62V_125C",
+      "why": "passing is enough; set from the front's worst corner with 10 pct left for the post-layout drift"
+    },
+    "cmrr_db": {
+      "max": -73,
+      "v1": "<= -80",
+      "front": "-76.5473 @ sf_1p62V_m25C / -101.065 @ sf_1p62V_m25C / -77.1923 @ sf_1p62V_m25C",
+      "why": "passing is enough; set from the front's worst corner with 5 pct left for the post-layout drift"
+    },
+    "psrp_db": {
+      "max": -68,
+      "v1": "<= -80",
+      "front": "-82.4765 @ ss_1p62V_125C / -77.7434 @ sf_1p62V_m25C / -71.1673 @ sf_1p62V_m25C",
+      "why": "passing is enough; set from the front's worst corner with 5 pct left for the post-layout drift"
+    },
+    "psrn_db": {
+      "max": -73,
+      "v1": "<= -80",
+      "front": "-80.6376 @ sf_1p62V_m25C / -78.4457 @ sf_1p62V_m25C / -76.728 @ ss_1p62V_m25C",
+      "why": "passing is enough; set from the front's worst corner with 5 pct left for the post-layout drift"
+    },
+    "psrr_db": {
+      "max": -68,
+      "v1": "<= -80",
+      "front": "-80.6376 @ sf_1p62V_m25C / -77.7434 @ sf_1p62V_m25C / -71.1673 @ sf_1p62V_m25C",
+      "why": "passing is enough; set from the front's worst corner with 5 pct left for the post-layout drift"
+    },
+    "power_mw": {
+      "max": 0.95,
+      "v1": "<= 0.3",
+      "front": "0.675656 @ fs_1p98V_125C / 0.878981 @ sf_1p98V_125C / 0.753065 @ ss_1p98V_125C",
+      "why": "passing is enough; set from the front's worst corner with 5 pct left for the post-layout drift"
+    },
+    "sr_v_per_us": {
+      "min": 0.4,
+      "v1": ">= 0.4",
+      "front": "1.31024 @ fs_1p62V_125C / 0.694125 @ fs_1p62V_125C / 1.11511 @ fs_1p62V_125C",
+      "why": "NOT relaxed: the front already passes v1 (1.31024 @ fs_1p62V_125C / 0.694125 @ fs_1p62V_125C / 1.11511 @ fs_1p62V_125C)"
+    },
+    "settling_s": {
+      "max": 1e-06,
+      "v1": "<= 1e-6",
+      "front": "3.66932e-07 @ sf_1p62V_m25C / 4.82149e-07 @ fs_1p62V_125C / 2.9775e-07 @ fs_1p62V_125C",
+      "why": "NOT relaxed: the front already passes v1 (3.66932e-07 @ sf_1p62V_m25C / 4.82149e-07 @ fs_1p62V_125C / 2.9775e-07 @ fs_1p62V_125C)"
+    },
+    "foml": {
+      "min": 100,
+      "v1": ">= 100",
+      "front": "297.851 @ fs_1p98V_125C / 149.405 @ ss_1p98V_125C / 241.491 @ ss_1p98V_125C",
+      "why": "NOT relaxed: the front already passes v1 (297.851 @ fs_1p98V_125C / 149.405 @ ss_1p98V_125C / 241.491 @ ss_1p98V_125C)"
+    },
+    "foms": {
+      "min": 320,
+      "v1": ">= 400",
+      "front": "580.586 @ fs_1p98V_125C / 328.021 @ ss_1p98V_125C / 504.071 @ ss_1p98V_125C",
+      "why": "passing is enough; set from the front's worst corner with 0 pct left for the post-layout drift"
+    },
+    "tc_per_c": {
+      "max": 1e-05,
+      "v1": "<= 10e-6",
+      "front": "2.31921e-06 @ fs_1p62V_m25C / 1.12845e-06 @ ss_1p62V_m25C / 3.05437e-06 @ fs_1p62V_m25C",
+      "why": "NOT relaxed: the front already passes v1 (2.31921e-06 @ fs_1p62V_m25C / 1.12845e-06 @ ss_1p62V_m25C / 3.05437e-06 @ fs_1p62V_m25C)"
+    }
+  },
+  "stability": {
+    "n_gain_crossings": {
+      "eq": 1
+    },
+    "pm_min_deg": {
+      "min": 45.0,
+      "max": 90.0
+    },
+    "max_peak_above_fc_db": {
+      "max": -10.0
+    },
+    "gm_db": {
+      "min": 10.0
+    },
+    "conditional": {
+      "eq": false
+    },
+    "nyquist_closed_loop_rhp": {
+      "eq": 0
+    },
+    "s_m": {
+      "min": 0.5
+    },
+    "m_t": {
+      "max": 1.3
+    },
+    "small_overshoot_frac": {
+      "max": 0.25
+    },
+    "small_tail_within_band": {
+      "eq": true
+    },
+    "quiet_pre_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_post_kick_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_growing": {
+      "eq": false
+    }
+  },
+  "measurement": {
+    "start_phase_abs_deg": {
+      "max": 1.0
+    },
+    "max_phase_step_deg": {
+      "max": 90.0
+    },
+    "lc_vs_mb_ugf_rel": {
+      "max": 0.2
+    },
+    "lc_vs_mb_pm_abs_deg": {
+      "max": 5.0
+    },
+    "decks_ok": {
+      "eq": true
+    }
+  },
+  "ac_items": [
+    "gain_db",
+    "gbw_hz",
+    "cmrr_db",
+    "psrp_db",
+    "psrn_db",
+    "psrr_db",
+    "n_gain_crossings",
+    "pm_min_deg",
+    "max_peak_above_fc_db",
+    "gm_db",
+    "conditional",
+    "nyquist_closed_loop_rhp",
+    "s_m",
+    "m_t",
+    "foms"
+  ],
+  "area": {
+    "gds_bbox_um2": {
+      "max": 14417.6,
+      "exam": "<= 7588.2",
+      "v2": "<= 7588.2",
+      "measured_no_rules": 6650.2,
+      "measured_all_rules": 12422.1,
+      "why": "RELAXED BY THE USER 2026-10-20 (option B) to the exam line x the MEASURED cost of the standing layout rules on this circuit: well groups +68.4 pct, even split -4.8 pct, common centroid +0, the two capacitors as arrays in tied-off dummy frames +21.5 pct.  The exam keeps 7588.2 and reports FAIL on it."
+    }
+  },
+  "corners": "all corners present in the signoff report (21 PVT + RC corners at final verification; tt and binding corners while iterating)"
+}

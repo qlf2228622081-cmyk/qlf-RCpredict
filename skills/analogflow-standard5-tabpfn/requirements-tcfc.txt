@@ -1,0 +1,9 @@
+# Recorded principal packages; Python 3.12.13, PyTorch CUDA 12.8 wheel source.
+numpy==2.5.0
+PyYAML==6.0.3
+torch==2.10.0+cu128
+tabpfn==10.0.0
+scikit-learn==1.9.0
+scipy==1.18.0
+pandas==3.1.2
+safetensors==0.7.0

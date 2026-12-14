@@ -1,0 +1,4 @@
+interface:
+  display_name: "AnalogFlow Standard-RC TabPFN"
+  short_description: "Four-circuit Standard-RC prediction and DE feedback"
+  default_prompt: "Use $analogflow-standard5-tabpfn to validate the bundled assets and integrate Standard-RC five-PVT stability predictions into this AnalogFlow environment."

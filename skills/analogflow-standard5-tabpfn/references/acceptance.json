@@ -1,0 +1,225 @@
+{
+  "status": "pass",
+  "date": "2026-12-14",
+  "delivery_version": "20261214_02",
+  "scope": "standard_RC_x_five_PVT_only",
+  "kind": "local_relocated_external_checkpoint_acceptance_not_recipient_deployment",
+  "checkpoint_source": "external_local",
+  "checkpoint_in_archive": false,
+  "checkpoint_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "model_upgrade_policy": "fixed_checkpoint_no_download_no_upgrade",
+  "tested_weight_location": "outside_skill_directory",
+  "tested_path_inputs": {
+    "three_circuit": "--model-path",
+    "TCFC": "ANALOGFLOW_TABPFN_MODEL_PATH"
+  },
+  "relocated_working_directory": "/tmp",
+  "original_repository_required_for_runtime": false,
+  "context_designs_per_circuit": 200,
+  "context_rows_per_circuit": 1000,
+  "context_rows_total": 4000,
+  "manifest_sha256": "b5723e2976e97136c3e6a88e415a79ba394aa585d899f7d6c02394d859c79053",
+  "runtime_code_sha256": {
+    "runtime/__init__.py": "c0c56b0d689d0ebe9e08701584af5be3f44f0327bcdf3a2f02859c93fca109aa",
+    "runtime/api.py": "46d41ae3b60399838d8c13152ec805a896448c632f868e809b6eb270e0f9a3df",
+    "runtime/goodenough.py": "9360d11939d0460b9afc06e924c8dd006c24a0fb55061ec047e0af6a11310981",
+    "runtime/inference.py": "d198c65619ac4b9a156cf2e10cfaa8dc4defeb95813794c3533049669de6c09a",
+    "runtime/p1_filter.py": "f4c727fa3301fdaa4ce989c0835aaa2638f9a7d9497b9050a96d0835bcf9e660",
+    "runtime/scoring.py": "46131cd548103658e5225d4e4ced29a0d1548818c3f3b792ba19adfd45b33905"
+  },
+  "cpu_tests": {
+    "passed": 17,
+    "failed": 0,
+    "relocated": true
+  },
+  "skill_metadata_validation": {
+    "status": "pass",
+    "tool": "skill-creator/scripts/quick_validate.py"
+  },
+  "archived_score_replay": {
+    "status": "pass",
+    "mode": "archived_score_replay_no_new_inference",
+    "candidates": {
+      "NMCNR": 8,
+      "SMCNR": 8,
+      "Cascode": 8,
+      "TCFC": 8
+    }
+  },
+  "gpu_cases": [
+    {
+      "status": "pass",
+      "circuit": "NMCNR",
+      "candidates": 8,
+      "max_abs_prediction_difference": {
+        "pm_min_deg": 0.0,
+        "gm_db": 0.0,
+        "s_m": 0.0,
+        "m_t": 0.0
+      },
+      "rank_order": [
+        "e000",
+        "e007",
+        "e005",
+        "e003",
+        "e002",
+        "e001",
+        "e006",
+        "e004"
+      ],
+      "tolerances": {
+        "prediction_atol": 0.0001,
+        "prediction_rtol": 1e-05,
+        "score_atol": 1e-10,
+        "score_rtol": 1e-10
+      },
+      "runtime": {
+        "tabpfn": "10.0.0",
+        "torch": "2.7.1+cu126",
+        "checkpoint_source": "external_local",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "fit_calls": 4,
+        "query_rows": 40,
+        "wall_s": 33.70680624098168,
+        "peak_gpu_gib": 1.5891966819763184
+      }
+    },
+    {
+      "status": "pass",
+      "circuit": "SMCNR",
+      "candidates": 8,
+      "max_abs_prediction_difference": {
+        "pm_min_deg": 0.0,
+        "gm_db": 0.0,
+        "s_m": 0.0,
+        "m_t": 0.0
+      },
+      "rank_order": [
+        "e007",
+        "e001",
+        "e006",
+        "e003",
+        "e005",
+        "e004",
+        "e000",
+        "e002"
+      ],
+      "tolerances": {
+        "prediction_atol": 0.0001,
+        "prediction_rtol": 1e-05,
+        "score_atol": 1e-10,
+        "score_rtol": 1e-10
+      },
+      "runtime": {
+        "tabpfn": "10.0.0",
+        "torch": "2.7.1+cu126",
+        "checkpoint_source": "external_local",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "fit_calls": 4,
+        "query_rows": 40,
+        "wall_s": 10.650775477988645,
+        "peak_gpu_gib": 1.5901923179626465
+      }
+    },
+    {
+      "status": "pass",
+      "circuit": "Cascode",
+      "candidates": 8,
+      "max_abs_prediction_difference": {
+        "pm_min_deg": 0.0,
+        "gm_db": 0.0,
+        "s_m": 0.0,
+        "m_t": 0.0
+      },
+      "rank_order": [
+        "e007",
+        "e006",
+        "e001",
+        "e000",
+        "e003",
+        "e002",
+        "e004",
+        "e005"
+      ],
+      "tolerances": {
+        "prediction_atol": 0.0001,
+        "prediction_rtol": 1e-05,
+        "score_atol": 1e-10,
+        "score_rtol": 1e-10
+      },
+      "runtime": {
+        "tabpfn": "10.0.0",
+        "torch": "2.7.1+cu126",
+        "checkpoint_source": "external_local",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "fit_calls": 4,
+        "query_rows": 40,
+        "wall_s": 11.912501990998862,
+        "peak_gpu_gib": 1.5306658744812012
+      }
+    },
+    {
+      "status": "pass",
+      "circuit": "TCFC",
+      "candidates": 8,
+      "max_abs_prediction_difference": {
+        "pm_min_deg": 0.0,
+        "gm_db": 0.0,
+        "s_m": 0.0,
+        "m_t": 0.0
+      },
+      "rank_order": [
+        "e006",
+        "e003",
+        "e004",
+        "e000",
+        "e005",
+        "e007",
+        "e002",
+        "e001"
+      ],
+      "tolerances": {
+        "prediction_atol": 0.0001,
+        "prediction_rtol": 1e-05,
+        "score_atol": 1e-10,
+        "score_rtol": 1e-10
+      },
+      "runtime": {
+        "tabpfn": "10.0.0",
+        "torch": "2.10.0+cu128",
+        "checkpoint_source": "external_local",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "fit_calls": 4,
+        "query_rows": 40,
+        "wall_s": 35.34831045099418,
+        "peak_gpu_gib": 1.6788272857666016
+      }
+    }
+  ],
+  "candidate_count": 32,
+  "predicted_scalar_count": 640,
+  "fit_calls": 16,
+  "maximum_abs_prediction_difference": 0.0,
+  "new_de_searches": 0,
+  "new_physical_simulations": 0,
+  "new_signoff_results": 0,
+  "recipient_machine_tested": false,
+  "recipient_pipeline_deployed": false,
+  "limitations": [
+    "Transfer consistency checked on archived samples with their fixed runtime profiles.",
+    "No new generalization benchmark, endpoint physical benefit, or recipient deployment is established.",
+    "Existing TCFC A/B endpoint equality and proxy infeasibility remain unchanged.",
+    "User supplies model under their own applicable authorization; file fingerprints do not verify license entitlement."
+  ],
+  "public_release": {
+    "repository": "https://github.com/qlf2228622081-cmyk/qlf-RCpredict",
+    "tag": "v1.0.0-standard5",
+    "cpu_tests_passed": 21,
+    "cpu_tests_failed": 0,
+    "new_export_tests_passed": 4,
+    "inference_and_scoring_runtime_byte_identical_to_revision02": true,
+    "all_context_and_contract_assets_byte_identical_to_revision02": true,
+    "gpu_evidence_origin": "existing revision02 four-circuit GPU acceptance in this report",
+    "new_gpu_inference_during_publication": false
+  }
+}

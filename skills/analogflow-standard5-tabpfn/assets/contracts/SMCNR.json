@@ -1,0 +1,172 @@
+{
+  "contract": "goodenough_smcnr_v2",
+  "version": "goodenough_smcnr_v2_20261015",
+  "circuit": "amp_smcnr",
+  "exam_reference": "exam_v1_20261015",
+  "previous": "goodenough_smcnr_v1_20261015",
+  "load_capacitance_pf": 10,
+  "performance": {
+    "gain_db": {
+      "min": 78.0,
+      "v1": ">= 100",
+      "front": "83.4 / 84.0 / 84.5 dB @ ff_1p62V_125C",
+      "why": "passing is enough; ~6 dB left for the layout"
+    },
+    "gbw_hz": {
+      "min": 150000.0,
+      "v1": ">= 1e6",
+      "front": "170 / 183 / 219 kHz @ fs corners",
+      "why": "passing is enough; ~12-30 pct left for interconnect RC"
+    },
+    "vos_sys_v": {
+      "max": 0.001,
+      "v1": "<= 60e-6",
+      "front": "503 / 657 / 873 uV @ sf/ff 1p62V",
+      "why": "systematic offset of this topology at 6 uW; the pre-layout front is already 0.5-0.9 mV"
+    },
+    "cmrr_db": {
+      "max": -70.0,
+      "v1": "<= -80",
+      "front": "-75.6 / -75.8 / -86.8 dB @ sf_1p62V_m25C",
+      "why": "passing is enough; 5 dB left"
+    },
+    "psrp_db": {
+      "max": -70.0,
+      "v1": "<= -80",
+      "front": "-75.2 / -75.4 / -85.2 dB @ sf_1p62V_m25C",
+      "why": "passing is enough; 5 dB left"
+    },
+    "psrn_db": {
+      "max": -70.0,
+      "v1": "<= -80",
+      "front": "-78.4 / -79.7 / -80.1 dB @ ff_1p62V_125C",
+      "why": "passing is enough"
+    },
+    "psrr_db": {
+      "max": -70.0,
+      "v1": "<= -80",
+      "front": "-75.2 / -75.4 / -78.4 dB",
+      "why": "worst of psrp / psrn"
+    },
+    "power_mw": {
+      "max": 0.3,
+      "v1": "<= 0.3",
+      "front": "5.8 / 7.2 / 7.7 uW",
+      "why": "NOT relaxed (and 40x of margin)"
+    },
+    "sr_v_per_us": {
+      "min": 0.05,
+      "v1": ">= 0.4",
+      "front": "0.060 / 0.063 / 0.076 V/us @ fs_1p62V",
+      "why": "passing is enough"
+    },
+    "settling_s": {
+      "max": 1e-05,
+      "v1": "<= 1e-6",
+      "front": "4.9 / 5.6 / 7.3 us @ sf/fs 1p62V",
+      "why": "passing is enough"
+    },
+    "foml": {
+      "min": 13.3,
+      "v1": ">= 13.3",
+      "front": "117 / 125 / 126",
+      "why": "NOT relaxed: v1 already passes by 10x"
+    },
+    "foms": {
+      "min": 33.3,
+      "v1": ">= 33.3",
+      "front": "337 / 386 / 341",
+      "why": "NOT relaxed: v1 already passes by 10x"
+    },
+    "tc_per_c": {
+      "max": 1e-05,
+      "v1": "<= 10e-6",
+      "front": "3.7 / 4.6 / 6.4 e-6",
+      "why": "NOT relaxed: v1 already passes"
+    }
+  },
+  "stability": {
+    "n_gain_crossings": {
+      "eq": 1
+    },
+    "pm_min_deg": {
+      "min": 45.0,
+      "max": 90.0
+    },
+    "max_peak_above_fc_db": {
+      "max": -10.0
+    },
+    "gm_db": {
+      "min": 10.0
+    },
+    "conditional": {
+      "eq": false
+    },
+    "nyquist_closed_loop_rhp": {
+      "eq": 0
+    },
+    "s_m": {
+      "min": 0.5
+    },
+    "m_t": {
+      "max": 1.3
+    },
+    "small_overshoot_frac": {
+      "max": 0.25
+    },
+    "small_tail_within_band": {
+      "eq": true
+    },
+    "quiet_pre_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_post_kick_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_growing": {
+      "eq": false
+    }
+  },
+  "measurement": {
+    "start_phase_abs_deg": {
+      "max": 1.0
+    },
+    "max_phase_step_deg": {
+      "max": 90.0
+    },
+    "lc_vs_mb_ugf_rel": {
+      "max": 0.2
+    },
+    "lc_vs_mb_pm_abs_deg": {
+      "max": 5.0
+    },
+    "decks_ok": {
+      "eq": true
+    }
+  },
+  "ac_items": [
+    "gain_db",
+    "gbw_hz",
+    "cmrr_db",
+    "psrp_db",
+    "psrn_db",
+    "psrr_db",
+    "n_gain_crossings",
+    "pm_min_deg",
+    "max_peak_above_fc_db",
+    "gm_db",
+    "conditional",
+    "nyquist_closed_loop_rhp",
+    "s_m",
+    "m_t",
+    "foms"
+  ],
+  "area": {
+    "gds_bbox_um2": {
+      "max": 16319.1,
+      "exam": "<= 16319.1",
+      "why": "circuit config signoff_area; smaller is better (back-end objective)"
+    }
+  },
+  "corners": "all corners present in the signoff report (21 PVT + RC corners at final verification; tt and binding corners while iterating)"
+}

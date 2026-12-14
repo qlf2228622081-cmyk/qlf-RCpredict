@@ -1,0 +1,85 @@
+{
+  "version": "tcfc_tt8_stab4_standard5_20261212_01",
+  "status": "task_specific_locked",
+  "scope": "TCFC 200 geometry x standard-RC five-PVT offline calibration and online feedback",
+  "parent_input_contract_path": "Dataset/configs/rc_pvt_target_contract_20261124_02.json",
+  "TT_input_metrics_ordered": [
+    "gain_db",
+    "gbw_hz",
+    "pm_min_deg",
+    "gm_db",
+    "power_mw",
+    "psrn_db",
+    "sr_v_per_us",
+    "settling_s"
+  ],
+  "TT_input_transform_ordered": [
+    "identity",
+    "log10",
+    "identity",
+    "identity",
+    "log10",
+    "identity",
+    "log10",
+    "log10"
+  ],
+  "benchmark_output_metrics_ordered": [
+    "gain_db",
+    "gbw_hz",
+    "pm_min_deg",
+    "gm_db",
+    "power_mw",
+    "psrn_db",
+    "sr_v_per_us",
+    "settling_s"
+  ],
+  "benchmark_output_transform_ordered": [
+    "identity",
+    "log10",
+    "identity",
+    "identity",
+    "log10",
+    "identity",
+    "log10",
+    "log10"
+  ],
+  "stability_output_metrics_ordered": [
+    "pm_min_deg",
+    "gm_db",
+    "s_m",
+    "m_t"
+  ],
+  "stability_output_transform_ordered": [
+    "identity",
+    "identity",
+    "identity",
+    "identity"
+  ],
+  "condition_scope": "standard_RC_x_five_PVT_only",
+  "pvt_ordered": [
+    "tt_1p80V_27C",
+    "fs_1p98V_125C",
+    "ss_1p62V_m25C",
+    "ff_1p98V_m25C",
+    "sf_1p62V_125C"
+  ],
+  "benchmark_score": "mean(abs(prediction-truth)/max(train-fold IQR,1e-12)); equal weight across eight metrics and five geometry folds",
+  "calibration_rule": {
+    "type": "directional_false_safe_quantile",
+    "alpha": 0.25,
+    "residual": "actual_minus_oof_prediction",
+    "finite_sample_rank_one_based": "min(n,ceil((n+1)*(1-alpha)))",
+    "g_low": "q_k(max(0,prediction-actual))",
+    "g_high": "q_k(max(0,actual-prediction))",
+    "guard_order": "[g_low,g_high]",
+    "zero_guard_default": false
+  },
+  "input_contract_path": "Dataset/configs/rc_pvt_target_contract_20261124_02.json",
+  "input_contract_sha256": "59b5b7a9883179e9bdb9327e3eae36585aa49a6802704883442929b8ddadf981",
+  "output_metrics_ordered": [
+    "pm_min_deg",
+    "gm_db",
+    "s_m",
+    "m_t"
+  ]
+}

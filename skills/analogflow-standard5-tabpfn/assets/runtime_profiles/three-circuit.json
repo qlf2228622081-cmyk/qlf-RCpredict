@@ -1,0 +1,50 @@
+{
+  "alpha": 0.25,
+  "checkpoint_path": "Dataset/experiments/pvt_model_attention_20261116_01/tabpfn_cache/tabpfn-v3.5-20260909.safetensors",
+  "checkpoint_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "circuit_runs": [
+    {
+      "circuit": "Cascode",
+      "context_rows": 1000,
+      "fit_calls": 20,
+      "oof_rows": 1000,
+      "wall_s": 32.10771060200932
+    },
+    {
+      "circuit": "NMCNR",
+      "context_rows": 1000,
+      "fit_calls": 20,
+      "oof_rows": 1000,
+      "wall_s": 23.80082264498924
+    },
+    {
+      "circuit": "SMCNR",
+      "context_rows": 1000,
+      "fit_calls": 20,
+      "oof_rows": 1000,
+      "wall_s": 21.969405802999972
+    }
+  ],
+  "context_lock_sha256": "8b19df51e52d5044ff965cb07461bf7f6201e708f50ce9e3a116e33bc7160193",
+  "contract_sha256": "781c595c0addd96448c468856c28fc337dbeb13acb9eb6506233f0705ffc998f",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_free_total_bytes_at_start": [
+    4885315584,
+    8585216000
+  ],
+  "model": {
+    "architecture": "TabPFNRegressor",
+    "fit_targets_independently": true,
+    "input_precision": "float32",
+    "n_estimators": 4,
+    "random_state": 17,
+    "tabpfn_version": "10.0.0"
+  },
+  "peak_gpu_gib": 1.5604519844055176,
+  "python": "/home/qlf/.venvs/pvt-models-gpu-20261117/bin/python3.11",
+  "python_version": "3.11.18",
+  "tabpfn": "10.0.0",
+  "torch": "2.7.1+cu126",
+  "total_wall_s": 78.11869274899072
+}

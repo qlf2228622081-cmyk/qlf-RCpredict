@@ -1,0 +1,181 @@
+{
+  "contract": "goodenough_cascode_v5",
+  "version": "goodenough_cascode_v5_20261019",
+  "circuit": "amp_cascode_miller",
+  "exam_reference": "exam_v1_20261017",
+  "previous": "goodenough_cascode_v4_20261017",
+  "relaxed_by_user": "2026-10-17 (standing): gds_bbox_um2 4097.2 -> 6555.5, the measured cost of the layout rules. v4 moved it to 5326.4 for the well groups and the common centroid; v3 moved vos_sys_v 4.5e-3 -> 9.0e-3 V and tc_per_c 7.0e-5 -> 9.0e-5 /C. No other item has ever moved.",
+  "load_capacitance_pf": 10,
+  "performance": {
+    "gain_db": {
+      "min": 72.0,
+      "v1": ">= 100",
+      "front": "77.9 / 78.3 / 80.0 dB @ ff_1p62V_125C",
+      "why": "passing is enough; ~5.9 dB left for the layout (measured gain drift of this project's layouts is <= 0.01 dB since the 1.0 um supply rule)"
+    },
+    "gbw_hz": {
+      "min": 1000000.0,
+      "v1": ">= 1e6",
+      "front": "2.93 / 3.80 / 4.36 MHz",
+      "why": "NOT relaxed: v1 already passes by 2.9-4.4x, and the worst RC drift this project has measured is -27 pct"
+    },
+    "vos_sys_v": {
+      "max": 0.009,
+      "v1": "<= 60e-6",
+      "v2": "<= 4.5e-3",
+      "front": "7306 / 7428 uV @ 21 corners (the only two candidates clean on every other item)",
+      "drift": "+1015 uV measured over 33 corners",
+      "why": "RELAXED BY THE USER 2026-10-17 (card K28): inside the cell area the exam area line allows (<= 2454 um2), every point of 120 DE evaluations that is stability-clean has Vos >= 5.18 mV; cell area vs Vos correlates -0.815 over 18 points judged at 21 corners"
+    },
+    "cmrr_db": {
+      "max": -30.0,
+      "v1": "<= -80",
+      "front": "-33.96 / -40.67 / -54.26 dB",
+      "why": "passing is enough; ~4 dB left (measured CMRR drift 0.0 dB)"
+    },
+    "psrp_db": {
+      "max": -20.0,
+      "v1": "<= -80",
+      "front": "-23.95 / -30.53 / -36.14 dB",
+      "why": "passing is enough; ~4 dB left"
+    },
+    "psrn_db": {
+      "max": -22.0,
+      "v1": "<= -80",
+      "front": "-27.24 / -33.56 / -37.26 dB",
+      "why": "passing is enough; ~5 dB left"
+    },
+    "psrr_db": {
+      "max": -20.0,
+      "v1": "<= -80",
+      "front": "-23.95 / -30.53 / -36.14 dB",
+      "why": "worst of psrp / psrn"
+    },
+    "power_mw": {
+      "max": 0.4,
+      "v1": "<= 0.3",
+      "front": "281 / 324 / 330 uW",
+      "why": "the ONLY v1 performance item this circuit's own front breaks: a folded cascode with a class-A output stage at multi-MHz GBW into 10 pF spends 0.22-0.40 mW, and v1's 0.3 mW is the AMP-family default of the import, not this design point's reach"
+    },
+    "sr_v_per_us": {
+      "min": 0.4,
+      "v1": ">= 0.4",
+      "front": "2.32 / 2.70 / 2.77 V/us",
+      "why": "NOT relaxed: v1 already passes by 5.8x"
+    },
+    "settling_s": {
+      "max": 1e-06,
+      "v1": "<= 1e-6",
+      "front": "0.25 / 0.28 / 0.24 us",
+      "why": "NOT relaxed: v1 already passes by 3.6x"
+    },
+    "foml": {
+      "min": 13.3,
+      "v1": ">= 13.3",
+      "front": "83.3 / 84.2 / 84.5",
+      "why": "NOT relaxed: v1 already passes by 6x"
+    },
+    "foms": {
+      "min": 33.3,
+      "v1": ">= 33.3",
+      "front": "137.5 / 137.6 / 142.7",
+      "why": "NOT relaxed: v1 already passes by 4x"
+    },
+    "tc_per_c": {
+      "max": 9e-05,
+      "v1": "<= 10e-6",
+      "v2": "<= 7.0e-5",
+      "front": "79.88 / 76.30 ppm/C @ 21 corners",
+      "drift": "-0.46 ppm/C measured over 33 corners (it improves)",
+      "why": "RELAXED BY THE USER 2026-10-17, same mechanism as vos_sys_v: cell area vs TC correlates -0.706"
+    }
+  },
+  "stability": {
+    "n_gain_crossings": {
+      "eq": 1
+    },
+    "pm_min_deg": {
+      "min": 45.0,
+      "max": 90.0
+    },
+    "max_peak_above_fc_db": {
+      "max": -10.0
+    },
+    "gm_db": {
+      "min": 10.0
+    },
+    "conditional": {
+      "eq": false
+    },
+    "nyquist_closed_loop_rhp": {
+      "eq": 0
+    },
+    "s_m": {
+      "min": 0.5
+    },
+    "m_t": {
+      "max": 1.3
+    },
+    "small_overshoot_frac": {
+      "max": 0.25
+    },
+    "small_tail_within_band": {
+      "eq": true
+    },
+    "quiet_pre_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_post_kick_pk_pk_v": {
+      "max": 0.001
+    },
+    "quiet_growing": {
+      "eq": false
+    }
+  },
+  "measurement": {
+    "start_phase_abs_deg": {
+      "max": 1.0
+    },
+    "max_phase_step_deg": {
+      "max": 90.0
+    },
+    "lc_vs_mb_ugf_rel": {
+      "max": 0.2
+    },
+    "lc_vs_mb_pm_abs_deg": {
+      "max": 5.0
+    },
+    "decks_ok": {
+      "eq": true
+    }
+  },
+  "ac_items": [
+    "gain_db",
+    "gbw_hz",
+    "cmrr_db",
+    "psrp_db",
+    "psrn_db",
+    "psrr_db",
+    "n_gain_crossings",
+    "pm_min_deg",
+    "max_peak_above_fc_db",
+    "gm_db",
+    "conditional",
+    "nyquist_closed_loop_rhp",
+    "s_m",
+    "m_t",
+    "foms"
+  ],
+  "area": {
+    "gds_bbox_um2": {
+      "max": 6555.5,
+      "exam": "<= 4097.2",
+      "v4": "<= 5326.4",
+      "measured_no_rules": 4133.9,
+      "measured_well_groups_and_common_centroid": 5197.2,
+      "measured_plus_capacitor_array_with_dummies": 6467.9,
+      "why": "RELAXED BY THE USER (standing decision 2026-10-17) to the exam line x the MEASURED cost of the layout rules: well groups +25.7 pct, common centroid +0, the capacitor as an array in a tied-off dummy frame +24.4 pct.  The exam keeps 4097.2 and reports FAIL on it."
+    }
+  },
+  "corners": "all corners present in the signoff report (21 PVT + RC corners at final verification; tt and binding corners while iterating)"
+}

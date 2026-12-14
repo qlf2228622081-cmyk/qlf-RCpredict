@@ -1,0 +1,17 @@
+This installable skill contains no checkpoint. The fixed checkpoint is distributed
+separately in the repository's Release under its original model license.
+
+The TABPFN-3.5 Model is licensed by Prior Labs GmbH under the TABPFN-3.5 Non-Commercial License.
+Copyright © Prior Labs GmbH 2026.
+THE SERVICES ARE PROVIDED FREE OF CHARGE: COMPANY SHALL NOT BE LIABLE FOR DAMAGES RESULTING FROM SLIGHT NEGLIGENCE. LIABILITY FOR GROSS NEGLIGENCE AND INTENTIONAL MISCONDUCT REMAINS UNAFFECTED.
+
+This project-specific research handoff is not an official Prior Labs product.
+The model license is included in licenses/TABPFN-3.5-LICENSE.txt.
+Upstream license: https://huggingface.co/Prior-Labs/tabpfn_3_5/raw/main/LICENSE
+
+Users supply local weights under their own applicable license or separate agreement.
+This package does not supply or verify those rights or collect license credentials.
+The base checkpoint is unchanged. Project-specific changes add AnalogFlow input,
+calibration, scoring and transfer tools; this is not an official Prior Labs product.
+See section 5 for liability terms, including the exclusion of slight negligence
+subject to the exceptions in that section.

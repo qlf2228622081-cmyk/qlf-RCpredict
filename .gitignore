@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+.env
+dist/
+work/
+weights/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
